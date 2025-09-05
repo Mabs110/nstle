@@ -1,0 +1,32 @@
+.header {
+  background-color: #E50102;
+  padding: 20px;
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+  }
+
+  &__carrito {
+    width: 50px;
+  }
+
+  &__search {
+    width: 100%;
+    max-width: 305px;
+    height: 42px;
+    background-image: url('../img/search.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    border: none;
+    padding: 10px 10px 10px 50px;
+    font-size: 25px;
+
+    &:not(:placeholder-shown) {
+      background-image: none;
+    }
+  }
+}

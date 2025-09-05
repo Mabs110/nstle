@@ -1,0 +1,15 @@
+.footer {
+  background-color: #E50102;
+  padding: 20px;
+
+  &__container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+  }
+
+  &__logo {
+    width: 200px;
+  }
+}

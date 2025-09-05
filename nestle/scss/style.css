@@ -1,0 +1,78 @@
+.header {
+  background-color: #E50102;
+  padding: 20px;
+}
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+.header__carrito {
+  width: 50px;
+}
+.header__search {
+  width: 100%;
+  max-width: 305px;
+  height: 42px;
+  background-image: url("../img/search.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  border: none;
+  padding: 10px 10px 10px 50px;
+  font-size: 25px;
+}
+.header__search:not(:-moz-placeholder) {
+  background-image: none;
+}
+.header__search:not(:placeholder-shown) {
+  background-image: none;
+}
+
+.footer {
+  background-color: #E50102;
+  padding: 20px;
+}
+.footer__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 50px;
+}
+.footer__logo {
+  width: 200px;
+}
+
+.compras {
+  background-color: #000;
+  padding: 10px 20px;
+}
+.compras__title {
+  color: #fff;
+}
+.compras__items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.blog {
+  padding: 20px;
+  margin: 10px;
+}
+.blog__img {
+  height: 270px;
+}
+
+.productos__container, .recetas__container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 20px;
+}
+
+@media screen and (min-width: 480px) {
+  .blog__img {
+    height: 300px;
+  }
+}/*# sourceMappingURL=style.css.map */
